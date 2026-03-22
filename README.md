@@ -2,6 +2,7 @@
 
 A full-stack web application for managing people records, built with React, Node.js (Express), PostgreSQL, and Docker.
 
+
 ## Technologies
 
 - **Frontend**: React 18 + Vite + React Router
